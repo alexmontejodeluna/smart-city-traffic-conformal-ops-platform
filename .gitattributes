@@ -1,0 +1,6 @@
+data/raw/*.csv -text
+*.gz binary
+*.zip binary
+*.sqlite binary
+*.png binary
+results/*.csv -text

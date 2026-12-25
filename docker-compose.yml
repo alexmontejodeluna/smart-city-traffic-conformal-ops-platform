@@ -1,0 +1,7 @@
+services:
+  traffic-ops-api:
+    build: .
+    container_name: smart-city-traffic-conformal-ops-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

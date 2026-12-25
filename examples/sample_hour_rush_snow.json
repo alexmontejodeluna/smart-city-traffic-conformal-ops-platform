@@ -1,0 +1,24 @@
+{
+  "features": {
+    "lag_1h": 4650,
+    "lag_2h": 4120,
+    "lag_24h": 4780,
+    "lag_168h": 4700,
+    "delta_1h_2h": 530,
+    "ratio_1h_168h": 0.99,
+    "hour_sin": 0.866,
+    "hour_cos": -0.5,
+    "hour_sin2": -0.866,
+    "hour_cos2": -0.5,
+    "is_weekend": 0,
+    "is_rush_hour": 1,
+    "is_holiday_fixed": 0,
+    "temp_c": -6.5,
+    "rain_1h_clean": 0.0,
+    "snow_1h_clean": 0.3,
+    "clouds_all": 90,
+    "is_precip": 1,
+    "is_snow_or_storm": 1,
+    "weather_event_count": 2
+  }
+}
